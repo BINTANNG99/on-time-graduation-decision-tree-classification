@@ -1,0 +1,21 @@
+Recommended repository name:
+on-time-graduation-decision-tree-classification
+
+Recommended GitHub title:
+On-Time Graduation Classification with Decision Trees
+
+Structure:
+on-time-graduation-decision-tree-classification/
+├── notebooks/
+│   ├── 01_decision_tree_baseline.ipynb
+│   └── 02_class_balance_experiments.ipynb
+├── README.md
+├── METHODOLOGY.md
+├── requirements.txt
+└── .gitignore
+
+Notes:
+- Both notebooks in this package are byte-for-byte copies of the uploaded files; source code was not revised.
+- Do not publish the notebooks as-is while saved outputs still expose NIM/NAMA.
+- Do not add the student dataset unless redistribution is explicitly authorized.
+- Do not rename the fitted estimator to C4.5 in public documentation; scikit-learn's implementation is CART with an entropy criterion.
