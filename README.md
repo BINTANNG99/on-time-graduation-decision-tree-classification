@@ -95,7 +95,6 @@ The second notebook writes temporary `.pkl` and `.png` files during execution. T
 Package versions were not recorded in the notebooks, so exact environment reproduction is not currently possible. `requirements.txt` lists the directly used third-party packages without inventing version numbers.
 
 ## Repository structure
-
 ```text
 on-time-graduation-decision-tree-classification/
 ├── notebooks/
@@ -107,10 +106,7 @@ on-time-graduation-decision-tree-classification/
 └── .gitignore
 ```
 
-No `data/`, `models/`, `reports/`, or `assets/` directory is added. The dataset cannot be assumed publishable, model files are generated during notebook execution, and the figures already exist as notebook outputs or generated PNG files.
-
 ## References
-
 - Scikit-learn developers. **Decision Trees**. https://scikit-learn.org/stable/modules/tree.html
 - Scikit-learn developers. **DecisionTreeClassifier**. https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html
 - Scikit-learn developers. **Cross-validation: evaluating estimator performance**. https://scikit-learn.org/stable/modules/cross_validation
